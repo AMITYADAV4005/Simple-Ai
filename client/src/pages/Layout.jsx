@@ -22,7 +22,7 @@ const Layout = () => {
           sidebar ? ( 
             <X onClick={()=> setSidebar(false )}  className='w-6 text-gray-600 sm:hidden'/>
           ):(
-            <Menu onClick={()=> setSidebar(false)} className='w-6 h-6 text-gray-600 sm:hidden' />
+            <Menu onClick={()=> setSidebar(!sidebar)} className='w-6 h-6 text-gray-600 sm:hidden' />
           )
         }
       
